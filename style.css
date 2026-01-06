@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f7fb;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #0a4fff, #00c6ff);
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header img {
+  height: 45px;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+section {
+  padding: 60px 10%;
+  background: white;
+  margin: 30px auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+h1, h2 {
+  color: #0a4fff;
+}
+
+.hero {
+  background: url('../images/students1.jpg') center/cover no-repeat;
+  padding: 120px 10%;
+  color: white;
+  border-radius: 0;
+}
+
+.hero h1 {
+  font-size: 48px;
+}
+
+.btn {
+  background: #0a4fff;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0a4fff;
+  color: white;
+}
